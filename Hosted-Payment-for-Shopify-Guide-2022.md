@@ -1,6 +1,6 @@
 
 ### Installation URL:
-> **https://accounts.shopify.com/store-login?redirect=settings%2Fpayments%2Falternative-providers%2F1058395**
+> **https://apps.shopify.com/fiuu-payment**
 
 
 ## Getting Started
